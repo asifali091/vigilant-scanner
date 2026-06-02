@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vigilant Security Scanner | Professional Security Assessment Platform</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-shield-alt"></i>
+                <span>VIGILANT<span class="logo-accent">SEC</span></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#dashboard" class="nav-link">Dashboard</a></li>
+                <li><a href="#reports" class="nav-link">Reports</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-certificate"></i> Professional Security Assessment Platform
+            </div>
+            <h1 class="hero-title">
+                Advanced <span class="gradient-text">Vulnerability</span><br>
+                Scanning & Assessment
+            </h1>
+            <p class="hero-subtitle">
+                Enterprise-grade security reconnaissance tool for comprehensive vulnerability detection,
+                subdomain enumeration, and automated security assessment.
+            </p>
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <div class="hero-stat-number">50+</div>
+                    <div class="hero-stat-label">Scan Modules</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="hero-stat-number">4000+</div>
+                    <div class="hero-stat-label">Nuclei Templates</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="hero-stat-number">24/7</div>
+                    <div class="hero-stat-label">Monitoring</div>
+                </div>
+            </div>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="scrollToSection('dashboard')">
+                    <i class="fas fa-chart-line"></i> View Dashboard
+                </button>
+                <button class="btn btn-secondary" onclick="showUploadModal()">
+                    <i class="fas fa-upload"></i> Upload Report
+                </button>
+            </div>
+        </div>
+        <div class="hero-wave">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+                <path fill="#ffffff" fill-opacity="1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,122.7C672,117,768,139,864,154.7C960,171,1056,181,1152,165.3C1248,149,1344,107,1392,85.3L1440,64L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Dashboard Section -->
+    <section id="dashboard" class="dashboard">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">Live Statistics</div>
+                <h2 class="section-title">Security Assessment <span class="gradient-text">Dashboard</span></h2>
+                <p class="section-subtitle">Real-time metrics from all security scans conducted</p>
+            </div>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-globe"></i></div>
+                    <div class="stat-info">
+                        <div class="stat-number" id="total-domains">0</div>
+                        <div class="stat-label">Domains Assessed</div>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-code-branch"></i></div>
+                    <div class="stat-info">
+                        <div class="stat-number" id="total-subdomains">0</div>
+                        <div class="stat-label">Subdomains Found</div>
+                    </div>
+                </div>
+                <div class="stat-card critical">
+                    <div class="stat-icon"><i class="fas fa-skull-crossbones"></i></div>
+                    <div class="stat-info">
+                        <div class="stat-number" id="critical-vulns">0</div>
+                        <div class="stat-label">Critical Vulnerabilities</div>
+                    </div>
+                </div>
+                <div class="stat-card high">
+                    <div class="stat-icon"><i class="fas fa-exclamation-triangle"></i></div>
+                    <div class="stat-info">
+                        <div class="stat-number" id="high-vulns">0</div>
+                        <div class="stat-label">High Severity</div>
+                    </div>
+                </div>
+                <div class="stat-card medium">
+                    <div class="stat-icon"><i class="fas fa-chart-line"></i></div>
+                    <div class="stat-info">
+                        <div class="stat-number" id="medium-vulns">0</div>
+                        <div class="stat-label">Medium Severity</div>
+                    </div>
+                </div>
+                <div class="stat-card low">
+                    <div class="stat-icon"><i class="fas fa-info-circle"></i></div>
+                    <div class="stat-info">
+                        <div class="stat-number" id="low-vulns">0</div>
+                        <div class="stat-label">Low Severity</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reports Section -->
+    <section id="reports" class="reports-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">Latest Assessments</div>
+                <h2 class="section-title">Security Assessment <span class="gradient-text">Reports</span></h2>
+                <p class="section-subtitle">Comprehensive security reports generated by Vigilant Scanner</p>
+            </div>
+            
+            <div class="reports-grid" id="reports-container">
+                <!-- Reports will be loaded here dynamically -->
+                <div class="loading-spinner">
+                    <i class="fas fa-spinner fa-spin"></i> Loading reports...
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <div class="section-tag">About Vigilant</div>
+                    <h2 class="section-title">Professional Security <span class="gradient-text">Reconnaissance</span> Tool</h2>
+                    <p class="about-text">
+                        Vigilant Security Scanner is a comprehensive, automated security assessment platform 
+                        designed for professional penetration testers and security researchers. It combines 
+                        multiple scanning techniques to provide a complete picture of your organization's 
+                        security posture.
+                    </p>
+                    
+                    <div class="features-grid">
+                        <div class="feature">
+                            <div class="feature-icon"><i class="fas fa-search"></i></div>
+                            <div class="feature-text">
+                                <h4>Subdomain Enumeration</h4>
+                                <p>Discover all subdomains using multiple sources</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon"><i class="fas fa-bug"></i></div>
+                            <div class="feature-text">
+                                <h4>Vulnerability Scanning</h4>
+                                <p>4000+ Nuclei templates for CVE detection</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon"><i class="fas fa-chart-pie"></i></div>
+                            <div class="feature-text">
+                                <h4>Asset Discovery</h4>
+                                <p>Find all assets associated with your domain</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon"><i class="fas fa-file-alt"></i></div>
+                            <div class="feature-text">
+                                <h4>Professional Reports</h4>
+                                <p>Detailed HTML reports with executive summaries</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stats-circle">
+                        <svg viewBox="0 0 100 100">
+                            <circle cx="50" cy="50" r="45" fill="none" stroke="#e9ecef" stroke-width="8"/>
+                            <circle cx="50" cy="50" r="45" fill="none" stroke="#667eea" stroke-width="8" 
+                                    stroke-dasharray="283" stroke-dashoffset="85"/>
+                        </svg>
+                        <div class="circle-text">
+                            <span class="circle-number">70%</span>
+                            <span class="circle-label">Faster than manual</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upload Modal -->
+    <div id="uploadModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-cloud-upload-alt"></i> Upload Security Report</h3>
+                <span class="modal-close" onclick="closeModal()">&times;</span>
+            </div>
+            <div class="modal-body">
+                <p>Upload your Vigilant Scanner HTML report to share it on the dashboard.</p>
+                <div class="upload-area" id="uploadArea">
+                    <i class="fas fa-file-upload"></i>
+                    <p>Drag & drop your report file here</p>
+                    <p class="upload-hint">or click to browse</p>
+                    <input type="file" id="fileInput" accept=".html" style="display: none;">
+                </div>
+                <div class="upload-info">
+                    <i class="fas fa-info-circle"></i> Maximum file size: 10MB
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>VIGILANT<span>SEC</span></span>
+                    </div>
+                    <p>Professional security assessment platform for comprehensive vulnerability detection.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#dashboard">Dashboard</a></li>
+                        <li><a href="#reports">Reports</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Scan Modules</h4>
+                    <ul>
+                        <li>Subdomain Discovery</li>
+                        <li>Vulnerability Scanning</li>
+                        <li>Port Scanning</li>
+                        <li>DNS Enumeration</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> security@vigilant.com</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Security Research Lab</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Vigilant Security Scanner. All rights reserved. | Professional Security Assessment Platform</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

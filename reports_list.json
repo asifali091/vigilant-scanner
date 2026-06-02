@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1779003373,
+    "filename": "report_20260517_033613.html",
+    "domain": "uod.ac.in",
+    "date": "2026-05-17",
+    "vulnerabilities": 47,
+    "subdomains": 93
+  },
+  {
+    "id": 1778963664,
+    "filename": "report_20260516_163424.html",
+    "domain": "uod.ac.in",
+    "date": "2026-05-16",
+    "vulnerabilities": 7,
+    "subdomains": 104
+  },
+  {
+    "id": 1778949127,
+    "filename": "report_20260516_123207.html",
+    "domain": "uod.ac.in",
+    "date": "2026-05-16",
+    "vulnerabilities": 7,
+    "subdomains": 93
+  },
+  {
+    "id": 1778850602,
+    "filename": "report_20260515_091002.html",
+    "domain": "uod.ac.in",
+    "date": "2026-05-15",
+    "vulnerabilities": 0,
+    "subdomains": 93
+  },
+  {
+    "id": 1778843715,
+    "filename": "report_20260515_071515.html",
+    "domain": "nsrit.edu.in",
+    "date": "2026-05-15",
+    "vulnerabilities": 0,
+    "subdomains": 15
+  }
+]
